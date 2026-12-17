@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f0ff;
+    color: #333;
+}
+
+header {
+    background-color: #9c87e8;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+}
+
+header p {
+    margin: 0;
+}
+
+main {
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.card {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+h2 {
+    color: #8065c9;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+select,
+button {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    background-color: #9c87e8;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #8065c9;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    background-color: #eeeaff;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 7px;
+    overflow-wrap: anywhere;
+}
+
+.task-info {
+    margin-bottom: 10px;
+}
+
+.task-info small {
+    display: block;
+    margin-top: 5px;
+    color: #666;
+}
+
+li.done .task-name {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.task-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.task-buttons button {
+    flex: 1;
+}
+
+.delete-button {
+    background-color: #dc6262;
+}
+
+.delete-button:hover {
+    background-color: #b83d3d;
+}
+
+.stats {
+    background-color: #e8f3ff;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.stats p {
+    margin: 8px 0;
+}
+
+#warning {
+    color: red;
+    font-weight: bold;
+}
+
+.message {
+    color: #b83d3d;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 94%;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .task-buttons {
+        flex-direction: column;
+    }
+}
