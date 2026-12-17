@@ -1,3 +1,9 @@
+<<<<<<< HEAD
+=======
+* {
+    box-sizing: border-box;
+}
+>>>>>>> d4cb733d70e337157b8be19924155aad04496bbe
 
 body {
     margin: 0;
@@ -7,6 +13,7 @@ body {
 }
 
 header {
+<<<<<<< HEAD
     background-color: #b9a7f5;
     color: white;
     text-align: center;
@@ -14,6 +21,19 @@ header {
 }
 
 header h1 {
+=======
+    background-color: #9c87e8;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+}
+
+header p {
+>>>>>>> d4cb733d70e337157b8be19924155aad04496bbe
     margin: 0;
 }
 
@@ -25,7 +45,11 @@ main {
 
 .card {
     background-color: white;
+<<<<<<< HEAD
     padding: 20px;
+=======
+    padding: 22px;
+>>>>>>> d4cb733d70e337157b8be19924155aad04496bbe
     margin-bottom: 25px;
     border-radius: 12px;
     box-shadow: 0 2px 8px #ddd;
@@ -41,7 +65,14 @@ form {
     gap: 10px;
 }
 
+<<<<<<< HEAD
 input, select, button {
+=======
+input,
+select,
+button {
+    width: 100%;
+>>>>>>> d4cb733d70e337157b8be19924155aad04496bbe
     padding: 12px;
     border: 1px solid #ccc;
     border-radius: 7px;
@@ -53,6 +84,10 @@ button {
     color: white;
     border: none;
     cursor: pointer;
+<<<<<<< HEAD
+=======
+    transition: background-color 0.2s;
+>>>>>>> d4cb733d70e337157b8be19924155aad04496bbe
 }
 
 button:hover {
@@ -69,6 +104,7 @@ li {
     padding: 12px;
     margin-top: 10px;
     border-radius: 7px;
+<<<<<<< HEAD
 }
 
 li button {
@@ -76,10 +112,46 @@ li button {
 }
 
 .done {
+=======
+    overflow-wrap: anywhere;
+}
+
+.task-info {
+    margin-bottom: 10px;
+}
+
+.task-info small {
+    display: block;
+    margin-top: 5px;
+    color: #666;
+}
+
+li.done .task-name {
+>>>>>>> d4cb733d70e337157b8be19924155aad04496bbe
     text-decoration: line-through;
     opacity: 0.5;
 }
 
+<<<<<<< HEAD
+=======
+.task-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.task-buttons button {
+    flex: 1;
+}
+
+.delete-button {
+    background-color: #dc6262;
+}
+
+.delete-button:hover {
+    background-color: #b83d3d;
+}
+
+>>>>>>> d4cb733d70e337157b8be19924155aad04496bbe
 .stats {
     background-color: #e8f3ff;
     padding: 15px;
@@ -87,11 +159,26 @@ li button {
     border-radius: 8px;
 }
 
+<<<<<<< HEAD
+=======
+.stats p {
+    margin: 8px 0;
+}
+
+>>>>>>> d4cb733d70e337157b8be19924155aad04496bbe
 #warning {
     color: red;
     font-weight: bold;
 }
 
+<<<<<<< HEAD
+=======
+.message {
+    color: #b83d3d;
+    font-weight: bold;
+}
+
+>>>>>>> d4cb733d70e337157b8be19924155aad04496bbe
 footer {
     text-align: center;
     padding: 20px;
@@ -104,6 +191,7 @@ footer {
     }
 
     .card {
+<<<<<<< HEAD
         padding: 14px;
     }
 
@@ -112,3 +200,12 @@ footer {
         box-sizing: border-box;
     }
 }
+=======
+        padding: 15px;
+    }
+
+    .task-buttons {
+        flex-direction: column;
+    }
+}
+>>>>>>> d4cb733d70e337157b8be19924155aad04496bbe
