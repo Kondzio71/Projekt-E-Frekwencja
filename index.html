@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>School Planner</h1>
+        <p>Twój szkolny organizer</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Moje zadania</h2>
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskName"
+                    placeholder="Nazwa zadania"
+                    required
+                >
+
+                <select id="taskSubject" required>
+                    <option value="">Wybierz przedmiot</option>
+                </select>
+
+                <input type="date" id="taskDate" required>
+
+                <button type="submit">Dodaj zadanie</button>
+            </form>
+
+            <p id="taskMessage" class="message"></p>
+            <ul id="taskList"></ul>
+        </section>
+
+        <section class="card">
+            <h2>Frekwencja</h2>
+
+            <form id="attendanceForm">
+                <select id="attendanceSubject" required>
+                    <option value="">Wybierz przedmiot</option>
+                </select>
+
+                <select id="attendanceStatus" required>
+                    <option value="">Wybierz obecność</option>
+                    <option value="present">Obecny</option>
+                    <option value="absent">Nieobecny</option>
+                    <option value="late">Spóźniony</option>
+                </select>
+
+                <button type="submit">Zapisz obecność</button>
+            </form>
+
+            <div class="stats">
+                <p>Obecności: <span id="presentCount">0</span></p>
+                <p>Nieobecności: <span id="absentCount">0</span></p>
+                <p>Spóźnienia: <span id="lateCount">0</span></p>
+                <p>Frekwencja: <span id="percentage">0%</span></p>
+            </div>
+
+            <p id="warning"></p>
+            <h3>Ostatnie wpisy</h3>
+            <ul id="attendanceList"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>School Planner - Projekt szkolny</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
